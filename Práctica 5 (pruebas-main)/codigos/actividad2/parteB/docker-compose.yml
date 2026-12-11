@@ -1,0 +1,32 @@
+services:
+  web:
+    build: ./app
+    container_name: practica5-web
+    ports:
+      - "5000:5000"
+    environment:
+      DB_HOST: db
+      DB_NAME: practica5
+      DB_USER: practica5
+      DB_PASSWORD: practica5
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:16-alpine
+    container_name: practica5-db
+    environment:
+      POSTGRES_DB: practica5
+      POSTGRES_USER: practica5
+      POSTGRES_PASSWORD: practica5
+    volumes:
+      - datos-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U practica5 -d practica5"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  datos-postgres:

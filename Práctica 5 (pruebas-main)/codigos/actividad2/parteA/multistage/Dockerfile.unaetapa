@@ -1,0 +1,9 @@
+# Versión SIN multi-stage: la imagen final incluye todo el compilador de Go
+FROM golang:1.23
+
+WORKDIR /src
+COPY main.go .
+RUN go build -o /app main.go
+
+EXPOSE 8080
+CMD ["/app"]

@@ -1,0 +1,11 @@
+# Clúster Kind de un solo nodo.
+# extraPortMappings publica el NodePort 30080 del nodo en localhost:30080 de Windows.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: practica5
+nodes:
+  - role: control-plane
+    extraPortMappings:
+      - containerPort: 30080
+        hostPort: 30080
+        protocol: TCP
