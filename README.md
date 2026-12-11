@@ -1,2 +1,2 @@
-# Acortador-de-URLs-con-estadisticas-de-uso
-Este proyecto fue realizado con fin educativo para Sistemas Distribuidos 
+# Prácticas 3, 5
+Repositorio de prácticas de la materia de Sistemas Distribuidos.
