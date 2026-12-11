@@ -2,6 +2,6 @@
 Repositorio de prácticas de la materia de Sistemas Distribuidos.
 
 Integrantes:
-Santos Garduño Hugo
-Peña Reyes Oscar Yishaq
+Santos Garduño Hugo, 
+Peña Reyes Oscar Yishaq, 
 Angel Perez Alejandro
